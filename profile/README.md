@@ -32,3 +32,6 @@ custom analytics and AI capabilities that unify data, generate insight, and acti
 
 </div>
 </div>
+<br/>
+<img src="https://qubitnexus.com/assets/imgs/flat_map%201.svg" 
+     style="width:100%; max-height:400px; object-fit:cover; border-radius:10px;" />
